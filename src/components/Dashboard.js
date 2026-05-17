@@ -10,7 +10,7 @@ const Dashboard = () => {
         const fetchPosts = async () => {
             try {
                 // Adjust this URL to your Django backend's actual endpoint
-                const response = await fetch('https://rsvp-backend-abyn.onrender.com/'); 
+                const response = await fetch('https://alaaalgharbi.pythonanywhere.com/'); 
                 if (!response.ok) {
                     throw new Error(`HTTP error! status: ${response.status}`);
                 }
